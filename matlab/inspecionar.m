@@ -6,8 +6,7 @@ a=readmatrix(fullfile(raiz,'dados','ball_pt.xlsx'),'Range','B1:BP3');
 assert(all(isfinite(a),'all'));figure;plot(a(3,:),a(1:2,:)');grid on
 xlabel('Posição (pol)');ylabel('Tensão (V)');legend('v1','v2');
 exportgraphics(gcf,fullfile(f,'tensoes.pdf'),'ContentType','vector');
-pif ~isfolder(f),mkdir(f);end
-a=readmatrix(fullfile(raiz,'dados','carga_eletrica.xlsx'),'Range','A2:A937');
+pa=readmatrix(fullfile(raiz,'dados','carga_eletrica.xlsx'),'Range','A2:A937');
 assert(all(isfinite(pa)));figure;plot(pa);grid on;xlabel('Hora da série');ylabel('Potência ativa (MW)');
 exportgraphics(gcf,fullfile(f,'carga.pdf'),'ContentType','vector');
 if ~isfolder(fullfile(raiz,'resultados')),mkdir(fullfile(raiz,'resultados'));end
