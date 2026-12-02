@@ -2,7 +2,7 @@
 
 Códigos do trabalho de Interfaceamento de Sistemas da UFOP. Usei MATLAB R2026b com o Deep Learning Toolbox.
 
-Para rodar, coloque as planilhas da disciplina na pasta dados: ball_pt.xlsx, dadosTrafos.xlsx e carga_eletrica.xlsx. O arquivo oleo_teste.csv traz as dez amostras da questão 6.
+As três planilhas usadas no trabalho estão incluídas na pasta dados: ball_pt.xlsx, dadosTrafos.xlsx e carga_eletrica.xlsx. O arquivo oleo_teste.csv traz as dez amostras da questão 6.
 
 Abra a pasta do projeto no MATLAB e execute:
 
